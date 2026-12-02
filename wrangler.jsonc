@@ -1,0 +1,20 @@
+{
+  "name": "payment-platform",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-09-01",
+  "keep_vars": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "run_worker_first": ["/api/*"]
+  },
+  // Valores NO secretos. Los secretos se añaden en el panel de Cloudflare (ver README).
+  "vars": {
+    "PAYPAL_ENV": "sandbox",
+    "PAYPAL_CLIENT_ID": "BAA5YxEE92pjBnUZzM9nTv60DCeeJwf2lcCkMBH_Z1de2u0CntJaFARWhE7PhUwM0MpQs_IqF7jILOQgjg",
+    "FIREBASE_DATABASE_URL": "https://online-ef50d-default-rtdb.firebaseio.com",
+    "FIREBASE_WEB_API_KEY": "AIzaSyCoTzHUkTo1w8hzFSf0wwU44Myccr2tj6U",
+    "ADMIN_UID": "HSdFsuXti8eVtfj3OKKHSouxWk92"
+  }
+}
